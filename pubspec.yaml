@@ -1,0 +1,60 @@
+name: auto_ai_diagnistic
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^7.2.0
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.5.4
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.1
+
+# Flutter Launcher Icons Config
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/Logo1.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/Logo1.png"
+
+# Flutter Native Splash Config
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/Logo1.png
+  android: true
+  ios: true
+  android_12:
+    image: assets/images/Logo1.png
+    color: "#000000"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: 'A'
+      fonts:
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+    - family: 'At'
+      fonts:
+        - asset: assets/fonts/Poppins-Thin.ttf
